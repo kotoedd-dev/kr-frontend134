@@ -1,0 +1,76 @@
+/* Адаптация для маленьких экранов */
+img, video { max-width: 100%; height: auto }
+.site-header__inner { flex-direction: column; align-items: stretch }
+.site-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) }
+.site-nav__link, .button { min-height: 44px; padding-inline: 10px }
+.site-nav__link[aria-current], .button:active { padding-inline: 9px }
+.hero, .products-grid, .catalog-layout, .product-detail, .order-form { grid-template-columns: minmax(0, 1fr) }
+.hero { padding: 14px }
+.hero img { aspect-ratio: 3/1 }
+.hero-showcase { min-height: 180px }
+.hero-showcase img { height: 170px; aspect-ratio: auto }
+input:not([type=checkbox]), select { min-height: 44px }
+.table-wrapper { overflow-x: auto }
+.status { padding-right: 120px; overflow-wrap: anywhere }
+.check { min-height: 44px }
+dialog { max-height: 90dvh; overflow-y: auto }
+main { overflow-wrap: anywhere }
+@media (min-width: 640px) {
+  .site-nav { display: flex }
+  .hero, .products-grid, .product-detail, .order-form { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .hero img { aspect-ratio: 2/1 }
+  .hero-showcase { min-height: 250px }
+  .hero-showcase img { height: 230px; aspect-ratio: auto }
+  .hero { padding: 22px }
+  .filters { grid-template-columns: repeat(2,minmax(0,1fr)); align-items: end }
+  .filters h2 { grid-column: 1/-1 }
+  .status { padding-right: 200px }
+}
+@media (min-width: 960px) {
+  .site-header__inner { flex-direction: row; align-items: center }
+  .hero { grid-template-columns: 1.3fr 1fr }
+  .products-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+  .catalog-layout { grid-template-columns: 210px minmax(0, 1fr) }
+  .filters { position: sticky; top: 10px; grid-template-columns: minmax(0,1fr) }
+  .catalog-layout .products-grid { grid-template-columns: repeat(2,minmax(0,1fr)) }
+}
+@media (min-width: 1150px) {
+  .catalog-layout .products-grid { grid-template-columns: repeat(3, minmax(0,1fr)) }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto }
+}
+@media (forced-colors: active) {
+  :focus-visible { outline: 3px solid Highlight }
+}
+/* Полоса помощника на телефоне */
+.filters .check { display: flex; align-items: center }
+@media (max-width: 720px) {
+  html:has(.ai-chat:not(:empty)) { background: silver }
+  body:has(.ai-chat:not(:empty)) {
+    height: calc(100dvh - 52px);
+    min-height: 0;
+    overflow: auto;
+    border-bottom: 2px solid white;
+  }
+  html:has(.ai-chat:not(:empty)) { overflow: hidden }
+  body:has(.ai-chat) > :not(.ai-chat) { flex-shrink: 0 }
+  body:has(.ai-chat) #root { min-height: 100% }
+  .ai-chat { right: 6px; bottom: 5px }
+  .ai-chat #bubble[hidden] + .desk .bar { display: none }
+  .ai-chat #bubble[hidden] + .desk .window { width: 52px }
+  .ai-chat #bubble[hidden] + .desk #helper img { height: 34px }
+  .ai-chat #bubble[hidden] + .desk::before {
+    content: "Помощник";
+    position: absolute;
+    right: 64px;
+    top: 12px;
+    font: 16px Desktop, sans-serif;
+    pointer-events: none;
+  }
+  .status { padding-right: 12px }
+  .site-nav__link:last-child:nth-child(odd) { grid-column: 1/-1 }
+}
+@media (min-width: 1200px) and (max-width: 1540px) {
+  .site-header, main { width: min(1160px, calc(100% - 214px)); margin-left: max(16px, (100% - 1340px) / 2) }
+}

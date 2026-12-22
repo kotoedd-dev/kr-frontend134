@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заявка — BEERCLICK</title>
+  <meta name="description" content="Учебная форма с выбором темы или товара.">
+  <link rel="icon" href="img/logo_bc.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/chat.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">Перейти к содержанию</a>
+  <header class="site-header win98-window">
+    <div class="window-title-bar">explorer.exe</div>
+    <div class="site-header__inner work-area">
+      <a class="brand" href="index.html"><img src="img/logo_bc.png" alt="Логотип BEERCLICK" width="44" height="44">BEERCLICK</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a class="site-nav__link" href="index.html">Главная</a>
+        <a class="site-nav__link" href="catalog.html">Каталог</a>
+        <a class="site-nav__link" href="order.html" aria-current="page">Заявка</a>
+        <a class="site-nav__link" href="contacts.html">Контакты</a>
+        <a class="site-nav__link" href="cart.html">Корзина <span data-count>(0)</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="win98-window">
+      <div class="window-title-bar">order.exe</div>
+      <div class="work-area">
+        <h1>Заявка</h1>
+        <p>Используйте вымышленные данные. Форма работает только в браузере.</p>
+        <noscript>Для подготовки заявки включите JavaScript. Данные формы не отправляются.</noscript>
+        <form class="order-form" id="order-form" method="dialog">
+          <div class="field">
+            <label for="name">Имя</label><input type="text" id="name" name="name" required aria-describedby="name-error" autocomplete="name" minlength="2">
+            <span class="error" id="name-error"></span>
+          </div>
+          <div class="field">
+            <label for="email">Электронная почта</label><input type="email" id="email" name="email" required aria-describedby="email-error" autocomplete="email" >
+            <span class="error" id="email-error"></span>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label><input type="tel" id="phone" name="phone" required aria-describedby="phone-error" autocomplete="tel" placeholder="+7 900 123-45-67" pattern="[+]?[0-9 \(\)\-]{10,20}">
+            <span class="error" id="phone-error"></span>
+          </div>
+          <div class="field">
+            <label for="topic">Тема или товар</label>
+            <select id="topic" name="topic" required aria-describedby="topic-error">
+              <option value="">Выберите тему</option>
+              <option value="question">Вопрос о проекте</option>
+            </select>
+            <span class="error" id="topic-error"></span>
+          </div>
+          <div class="field order-form__wide">
+            <label for="comment">Комментарий (необязательно)</label><textarea id="comment" name="comment" aria-describedby="comment-error" rows="3" maxlength="500"></textarea>
+            <span class="error" id="comment-error"></span>
+          </div>
+          <div class="field order-form__wide">
+            <label class="check" for="agreement"><input type="checkbox" id="agreement" name="agreement" required aria-describedby="agreement-error">Согласен на обработку данных</label>
+            <span class="error" id="agreement-error"></span>
+          </div>
+          <div class="order-form__wide actions">
+            <button class="button button--primary" type="submit">Подготовить заявку</button>
+            <button class="button" type="button" id="explain">Как это работает?</button>
+          </div>
+          <p class="success order-form__wide" id="success" role="status"></p>
+        </form></div>
+    </section>
+    <dialog id="help" aria-labelledby="help-title">
+      <div class="work-area">
+        <h2 id="help-title">Учебная заявка</h2>
+        <p>Заполните все поля, кроме необязательного комментария. Укажите телефон из 10 или 11 цифр. Данные остаются на устройстве.</p>
+        <form method="dialog"><button class="button" autofocus>Закрыть</button></form>
+      </div>
+    </dialog>
+  </main>
+  <footer class="status"><span>© 2026 BEERCLICK</span><a href="index.html#popular">Популярные товары</a></footer>
+  <div class="ai-chat" data-ai-chat></div>
+</body>
+</html>

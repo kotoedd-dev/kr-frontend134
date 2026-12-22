@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Карточка товара — BEERCLICK</title>
+  <meta name="description" content="Описание, цена и таблица характеристик канцелярии.">
+  <link rel="icon" href="img/logo_bc.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/chat.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">Перейти к содержанию</a>
+  <header class="site-header win98-window">
+    <div class="window-title-bar">explorer.exe</div>
+    <div class="site-header__inner work-area">
+      <a class="brand" href="index.html"><img src="img/logo_bc.png" alt="Логотип BEERCLICK" width="44" height="44">BEERCLICK</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a class="site-nav__link" href="index.html">Главная</a>
+        <a class="site-nav__link" href="catalog.html">Каталог</a>
+        <a class="site-nav__link" href="order.html">Заявка</a>
+        <a class="site-nav__link" href="contacts.html">Контакты</a>
+        <a class="site-nav__link" href="cart.html">Корзина <span data-count>(0)</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="win98-window">
+      <div class="window-title-bar">product.exe</div>
+      <div class="work-area"><h1>Карточка товара</h1><a href="catalog.html">← В каталог</a></div>
+    </section>
+    <div id="detail"></div>
+    <noscript>
+      <div class="static-details">
+        <article id="item-1" class="product-detail work-area">
+          <img src="img/product-1.png" alt="Балтика 9 «Крепкое»" width="720" height="360">
+          <div>
+            <h2>Балтика 9 «Крепкое»</h2><p>Крепкий лагер с насыщенным солодовым вкусом и мягким послевкусием.</p><strong>150 ₽</strong>
+            <div class="table-wrapper">
+              <table>
+                <caption>Характеристики</caption>
+                <thead><tr><th scope="col">Параметр</th><th scope="col">Значение</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Категория</th><td>Крепкое</td></tr>
+                  <tr><th scope="row">Объём</th><td>0,45 л</td></tr>
+                  <tr><th scope="row">Цвет</th><td>Тёмно-рубиновый</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <a class="button button--primary" href="order.html">Оформить заявку</a>
+          </div>
+        </article>
+        <article id="item-2" class="product-detail work-area">
+          <img src="img/product-2.png" alt="Heineken Lager" width="720" height="360">
+          <div>
+            <h2>Heineken Lager</h2><p>Светлый лагер с лёгкой горчинкой, свежим ароматом и узнаваемым вкусом.</p><strong>220 ₽</strong>
+            <div class="table-wrapper">
+              <table>
+                <caption>Характеристики</caption>
+                <thead><tr><th scope="col">Параметр</th><th scope="col">Значение</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Категория</th><td>Светлое</td></tr>
+                  <tr><th scope="row">Объём</th><td>0,33 л</td></tr>
+                  <tr><th scope="row">Цвет</th><td>Золотистый</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <a class="button button--primary" href="order.html">Оформить заявку</a>
+          </div>
+        </article>
+        <article id="item-3" class="product-detail work-area">
+          <img src="img/product-3.png" alt="Охота Крепкое" width="720" height="360">
+          <div>
+            <h2>Охота Крепкое</h2><p>Крепкий светлый лагер с плотным вкусом и выразительным ароматом хмеля.</p><strong>150 ₽</strong>
+            <div class="table-wrapper">
+              <table>
+                <caption>Характеристики</caption>
+                <thead><tr><th scope="col">Параметр</th><th scope="col">Значение</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Категория</th><td>Крепкое</td></tr>
+                  <tr><th scope="row">Объём</th><td>1,5 л</td></tr>
+                  <tr><th scope="row">Цвет</th><td>Янтарный</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <a class="button button--primary" href="order.html">Оформить заявку</a>
+          </div>
+        </article>
+      </div>
+    </noscript>
+  </main>
+  <footer class="status"><span>© 2026 BEERCLICK</span><a href="index.html#popular">Популярные товары</a></footer>
+  <div class="ai-chat" data-ai-chat></div>
+</body>
+</html>

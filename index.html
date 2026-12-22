@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог напитков — BEERCLICK</title>
+  <meta name="description" content="Учебный каталог напитков BEERCLICK с карточками товаров и фильтрами.">
+  <link rel="icon" href="img/logo_bc.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/chat.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">Перейти к содержанию</a>
+  <header class="site-header win98-window">
+    <div class="window-title-bar">explorer.exe</div>
+    <div class="site-header__inner work-area">
+      <a class="brand" href="index.html"><img src="img/logo_bc.png" alt="Логотип BEERCLICK" width="44" height="44">BEERCLICK</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a class="site-nav__link" href="index.html" aria-current="page">Главная</a>
+        <a class="site-nav__link" href="catalog.html">Каталог</a>
+        <a class="site-nav__link" href="order.html">Заявка</a>
+        <a class="site-nav__link" href="contacts.html">Контакты</a>
+        <a class="site-nav__link" href="cart.html">Корзина <span data-count>(0)</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="win98-window">
+      <div class="window-title-bar">BEERCLICK.exe</div>
+      <div class="work-area hero">
+        <div>
+          <h1>Выбери свой напиток</h1>
+          <p>Вкусно, душевно, расслабишься вмиг.<br>Лучшее пиво — только в BEERCLICK!🍺</p>
+          <div class="actions">
+            <a class="button button--primary" href="catalog.html">Открыть каталог</a>
+            <a class="button" href="#popular">Популярное ↓</a>
+          </div>
+        </div>
+        <div class="hero-showcase" aria-label="Примеры товаров">
+          <img src="img/product-3.png" alt="Охота Крепкое" width="300" height="300">
+          <img src="img/product-2.png" alt="Heineken Lager" width="300" height="300">
+          <img src="img/product-5.png" alt="Сидр «Три яблока»" width="300" height="300">
+        </div>
+      </div>
+    </section>
+    <aside id="advantages" class="benefits win98-window">
+      <h2>Преимущества</h2><span>Объём в карточке</span><span>Цены в рублях</span><span>Без регистрации</span>
+    </aside>
+    <section class="win98-window" id="popular">
+      <div class="window-title-bar">popular.exe</div>
+      <div class="work-area">
+        <h2>Популярные товары</h2>
+        <div class="products-grid" id="featured"></div>
+        <noscript>
+          <div class="products-grid">
+            <article class="product-card">
+                  <span class="product-card__badge">Крепкое</span>
+                  <img class="product-card__image" src="img/product-1.png" alt="Балтика 9 «Крепкое»" width="720" height="360" loading="lazy">
+                  <h3>Балтика 9 «Крепкое»</h3>
+                  <p>Крепкий лагер с насыщенным солодовым вкусом и мягким послевкусием.</p>
+                  <div class="product-card__bottom"><strong>150 ₽</strong><a class="button" href="product.html#item-1" aria-label="Подробнее о товаре Балтика 9 «Крепкое»">Подробнее</a></div>
+                </article>
+            <article class="product-card">
+                  <span class="product-card__badge">Светлое</span>
+                  <img class="product-card__image" src="img/product-2.png" alt="Heineken Lager" width="720" height="360" loading="lazy">
+                  <h3>Heineken Lager</h3>
+                  <p>Светлый лагер с лёгкой горчинкой, свежим ароматом и узнаваемым вкусом.</p>
+                  <div class="product-card__bottom"><strong>220 ₽</strong><a class="button" href="product.html#item-2" aria-label="Подробнее о товаре Heineken Lager">Подробнее</a></div>
+                </article>
+            <article class="product-card">
+                  <span class="product-card__badge">Крепкое</span>
+                  <img class="product-card__image" src="img/product-3.png" alt="Охота Крепкое" width="720" height="360" loading="lazy">
+                  <h3>Охота Крепкое</h3>
+                  <p>Крепкий светлый лагер с плотным вкусом и выразительным ароматом хмеля.</p>
+                  <div class="product-card__bottom"><strong>150 ₽</strong><a class="button" href="product.html#item-3" aria-label="Подробнее о товаре Охота Крепкое">Подробнее</a></div>
+                </article>
+          </div>
+        </noscript>
+      </div>
+    </section>
+  </main>
+  <footer class="status"><span>© 2026 BEERCLICK</span><a href="index.html#popular">Популярные товары</a></footer>
+  <div class="ai-chat" data-ai-chat></div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Корзина — BEERCLICK</title>
+  <meta name="description" content="Список выбранных товаров и расчёт суммы.">
+  <link rel="icon" href="img/logo_bc.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/chat.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">Перейти к содержанию</a>
+  <header class="site-header win98-window">
+    <div class="window-title-bar">explorer.exe</div>
+    <div class="site-header__inner work-area">
+      <a class="brand" href="index.html"><img src="img/logo_bc.png" alt="Логотип BEERCLICK" width="44" height="44">BEERCLICK</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a class="site-nav__link" href="index.html">Главная</a>
+        <a class="site-nav__link" href="catalog.html">Каталог</a>
+        <a class="site-nav__link" href="order.html">Заявка</a>
+        <a class="site-nav__link" href="contacts.html">Контакты</a>
+        <a class="site-nav__link" href="cart.html" aria-current="page">Корзина <span data-count>(0)</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="win98-window">
+      <div class="window-title-bar">cart.exe</div>
+      <noscript>Для работы с корзиной включите JavaScript.</noscript>
+      <div class="work-area"><h1>Корзина</h1><div id="basket"></div><p class="cart-total" id="total" role="status"></p><div class="actions"><a class="button" href="catalog.html">В каталог</a><a id="checkout" class="button button--primary" href="order.html?cart=1">К заявке</a></div></div>
+    </section>
+  </main>
+  <footer class="status"><span>© 2026 BEERCLICK</span><a href="index.html#popular">Популярные товары</a></footer>
+  <div class="ai-chat" data-ai-chat></div>
+</body>
+</html>

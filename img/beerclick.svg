@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 48 48" shape-rendering="crispEdges">
+  <title>BEERCLICK</title>
+  <path fill="#111" d="M16 2h16v3h2v7h2v5h3v5h2v18h-2v4H9v-4H7V22h2v-5h3v-5h2V5h2z"/>
+  <path fill="#d2a33c" d="M18 4h12v2h2v5H16V6h2z"/>
+  <path fill="#f2d66b" d="M18 4h12v2H18zM17 8h14v3H17z"/>
+  <path fill="#27804b" d="M16 12h16v5h3v5h2v17H11V22h2v-5h3z"/>
+  <path fill="#a2e9b1" d="M17 12h5v5h-3v4h-2zM13 22h3v16h-3z"/>
+  <path fill="#0b553a" d="M11 28h26v11H11z"/>
+  <path fill="#fff" d="M14 30h20v7H14z"/>
+  <path fill="#111" d="M17 32h14v1H17zM19 34h10v1H19z"/>
+</svg>
